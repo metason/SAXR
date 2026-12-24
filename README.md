@@ -101,7 +101,7 @@ Example of a config.json file:
 }
 ```
 <img src="docu/images/blender.jpg"/> 
-*Editing a config.json in VS Code (left) and rendered in Blender (right)*
+<sup>Figure: Editing a config.json in VS Code (left) and rendered in Blender (right)</sup>
 
 ## Data Reps
 
