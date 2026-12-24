@@ -100,6 +100,8 @@ Example of a config.json file:
 	"panels": ["xy", "-xy", "zy", "-zy", "xz", "lc=_"]
 }
 ```
+<img src="docu/images/blender.jpg"/> 
+<center>Editing a config.json in VS Code (left) and rendered in Blender (right)</center>
 
 ## Data Reps
 
